@@ -28,13 +28,6 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## Deploy on Streamlit Community Cloud
-
-1. Push this folder to a **public** GitHub repository.
-2. On share.streamlit.io, sign in with GitHub → **Create app** → pick the repository, branch `main`,
-   main file `app.py`. Under **Advanced settings**, choose Python **3.12**.
-3. Click **Deploy**, then open the link on a phone to check it.
-
 ## Demo examples (real test-set customers)
 
 All three are in the app's "Start from an example" list, so they can be loaded in one click
